@@ -1,0 +1,9 @@
+=== Excise Inspection Manager v4d ===
+Build completed: 6/7/2026, 9:52:10 pm IST
+
+Features:
+- Fixed OAuth client ID for Google Identity Services
+- Clean fresh build with production-only deps
+- Package reduced from 253 dev deps to 58 production deps
+
+Status: ✅ BUILD COMPLETE

@@ -1,0 +1,28 @@
+RENDERER:
+  distance_km in HTML: false
+  distance_calc: false
+  mappings tab: false
+  bulk in licensee: true
+  licensee edit: false
+  licensee delete: true
+  export excel: true
+  export pdf: true
+  licensee refresh: true
+MAIN.JS:
+  update-licensee: false
+  delete-licensee: true
+  open-file: true
+  export-excel: true
+  export-pdf: true
+  export-month-excel: true
+  export-diary-excel: true
+  distance_km: true
+  calc-distance: true
+INSPECTION-MANAGER:
+  exportToSpreadsheet: true
+  generateHtmlReport: true
+  distance_km: true
+DIARY-GENERATOR:
+  exportToExcel: true
+  exportToDocx: true
+  distance_km: false
